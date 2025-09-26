@@ -1,0 +1,22 @@
+import tkinter
+screen = tkinter.Tk()
+screen.geometry("400x400")
+
+
+
+l1=tkinter.Label(screen,text="enter weight in kg")
+l2=tkinter.Label(screen,text="gram")
+l3=tkinter.Label(screen,text="pounds")
+l4=tkinter.Label(screen,text="ounce")
+l5=tkinter.Label(screen,text= "")
+l6=tkinter.Label(screen,text= "")
+l7=tkinter.Label(screen,text="" )
+e1=tkinter.Entry(screen)
+b1=tkinter.Button(screen,text="convert")
+l1.grid(row=1,column=1)
+l2.grid(row=2,column=1)
+l3.grid(row=3,column=1)
+l4.grid(row=4,column=4)
+e1.grid(row=1,column=2)
+b1.grid(row=1,column=3)
+screen.mainloop()
